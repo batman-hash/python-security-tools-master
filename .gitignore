@@ -1,0 +1,20 @@
+# Python cache/virtualenv
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local editor/runtime state
+.vscode/
+.codex
+
+# Local secrets and OAuth tokens
+credentials.json
+token.json
+gmail_api_token.json
+
+# Local data/cache artifacts
+*.db
+network_logs/
+ssl_material/
+ssl_material_test/
+ssl_material_test2/
